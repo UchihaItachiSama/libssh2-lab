@@ -1,5 +1,5 @@
 .vscode/
 .DS_Store
 install/
-libssh2/
+!libssh2
 .devcontainer/welcome.txt
