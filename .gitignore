@@ -1,0 +1,5 @@
+.vscode/
+.DS_Store
+install/
+libssh2/
+.devcontainer/welcome.txt
